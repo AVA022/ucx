@@ -119,3 +119,5 @@ go.work
 go.work.sum
 bindings/go/pkg/
 bindings/go/go.sum
+install/
+ucp_client_server
